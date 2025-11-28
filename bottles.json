@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Water Bottle",
+    "volume": 500,
+    "color": "Blue",
+    "material": "Plastic",
+    "price": 5.99,
+    "brand": "AquaPure",
+    "usageDuration": "6 months",
+    "weight": 150,
+    "canUseHot": false,
+    "canUseCold": true,
+    "image": "https://example.com/images/water-bottle.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sports Bottle",
+    "volume": 750,
+    "color": "Red",
+    "material": "Stainless Steel",
+    "price": 15.49,
+    "brand": "FlexiSport",
+    "usageDuration": "1 year",
+    "weight": 300,
+    "canUseHot": true,
+    "canUseCold": true,
+    "image": "https://example.com/images/sports-bottle.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Thermal Bottle",
+    "volume": 1000,
+    "color": "Black",
+    "material": "Insulated Stainless Steel",
+    "price": 22.99,
+    "brand": "ThermaPro",
+    "usageDuration": "8 months",
+    "weight": 450,
+    "canUseHot": true,
+    "canUseCold": true,
+    "image": "https://example.com/images/thermal-bottle.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Glass Bottle",
+    "volume": 350,
+    "color": "Clear",
+    "material": "Glass",
+    "price": 12.99,
+    "brand": "PureGlass",
+    "usageDuration": "4 months",
+    "weight": 500,
+    "canUseHot": true,
+    "canUseCold": true,
+    "image": "https://example.com/images/glass-bottle.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Kids Bottle",
+    "volume": 400,
+    "color": "Pink",
+    "material": "BPA-free Plastic",
+    "price": 7.99,
+    "brand": "Kiddo",
+    "usageDuration": "2 months",
+    "weight": 120,
+    "canUseHot": false,
+    "canUseCold": true,
+    "image": "https://example.com/images/kids-bottle.jpg"
+  }
+]
